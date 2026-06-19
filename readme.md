@@ -150,6 +150,7 @@ Jsonnet packages/libraries that contain Grafana dashboards, Prometheus recording
 - [Tanka][tanka] - [Grafana][grafana]'s reimplementation of [Ksonnet][ksonnet]. Flexible, reusable and concise configuration for Kubernetes.
 - [qbec][qbec] - Tool to configure and create Kubernetes objects on multiple environments by [Splunk][splunk].
 - [k8s][jsonnet-libs/k8s] - Code generator for the Jsonnet Kubernetes library.
+- [Kapitan][kapicorp/kapitan] - Inventory-driven configuration generator that uses Jsonnet (alongside Jinja2 and Kadet) to render Kubernetes manifests across multiple environments.
 
 ### Kubernetes Guides & Talks
 
@@ -212,6 +213,7 @@ To the extent possible under law, Jacob Colvin has waived all copyright and rela
 [jsonnet-libs/docsonnet]: https://github.com/jsonnet-libs/docsonnet
 [jsonnet-libs/k8s]: https://github.com/jsonnet-libs/k8s
 [jsonnet-libs/oauth2-proxy]: https://github.com/grafana/jsonnet-libs/blob/master/oauth2-proxy
+[kapicorp/kapitan]: https://github.com/kapicorp/kapitan
 [kubernetes/kube-state-metrics]: https://github.com/kubernetes/kube-state-metrics/tree/master/jsonnet/kube-state-metrics
 [legovaer/jsonnet-docblock-parser]: https://github.com/legovaer/jsonnet-docblock-parser
 [liamdawson/vscode-jsonnet-language]: https://github.com/liamdawson/vscode-jsonnet-language
